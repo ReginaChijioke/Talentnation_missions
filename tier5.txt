@@ -1,0 +1,65 @@
+TIER 5: THE ONLINE STORE
+
+Scenario: A customer orders a product from an online store.
+
+THE CHAIN
+Customer
+-> Login (verify who the customer is)
+-> Customer input (product, quantity, delivery info, payment info)
+-> Application/program (receives the input and runs its instructions)
+-> Instructions and data processing (check stock, calculate total)
+-> Stored data (the order is saved)
+-> Result: order confirmed, total shown to the customer
+
+1. CUSTOMER INPUT (data and types)
+- Username: text
+- Passcode: text (stored as an integer, 0042 would become 42 and the customer could never log in)
+- Product: text
+- Size: stored separately from the product name
+- Quantity: integer (you cannot order 2.5 pairs of shoes)
+- Delivery info: text (a phone number like 08031234567 needs text so the leading zero is kept)
+- Payment info: text (the store should not keep the full card number after payment)
+- Price: integer, in the smallest unit (kobo), so no fraction is lost
+
+2. LOGIN
+- The system verifies who the customer is before anything else, like the PIN in the ATM.
+- If login fails, show "incorrect username or password". This helps an honest customer without telling an attacker which usernames exist.
+- After five wrong attempts, lock login for 24 hours.
+
+3. APPLICATION / PROGRAM
+The online store application receives the customer's input and follows instructions that tell the computer what to do with it.
+
+4. INSTRUCTIONS
+a. Identify the selected product using its unique product ID, because name and size alone can be shared by two products, like an account number in the ATM.
+b. Check availability:
+   If the quantity wanted is less than or equal to the quantity in stock, continue with the order.
+   If the quantity wanted is more than the quantity in stock, tell the customer how many are available (for example, "Only 2 available") and ask if they want to order a smaller quantity.
+c. Calculate the order total.
+d. Save the order information.
+e. Update the stock, subtracting the quantity ordered.
+
+5. DATA PROCESSING (Input, Processing, Output)
+Input: price = 50,000 and quantity = 2
+Processing: multiply price by quantity using the "*" operator
+Output: order total = 100,000
+
+6. STORED DATA
+Customer, product ID, quantity, order amount, delivery info, order status, and the last four digits of the card only. The computer stores all of this as digital data (binary).
+
+7. RESULT / OUTPUT
+"Order confirmed. Total: 100,000."
+
+FINAL CHAIN 
+Customer -> login -> application -> instructions (check stock, calculate total) -> stored data -> result
+
+ANSWERS TO THE MISSION QUESTIONS
+What is the computer doing? It stores, processes and communicates the data: it holds the stock and order records, runs the calculation, and shows the result.
+What is the program doing? It receives the customer's input, checks it, and follows the instructions in order.
+What data is involved? Username, passcode, product, quantity, delivery info, payment info, price, stock count, order total.
+What instructions are being executed? Verify the login, identify the product, check stock, calculate the total, save the order, update the stock.
+What is the output? The order confirmation and the total.
+What needs to be stored for the system to remember the order? Customer, product ID, quantity, order amount, delivery info, order status.
+
+FINAL REFLECTION
+"A computer does not understand the real world directly. It works with representations of information and follows instructions for processing those representations."
+A computer does not know what "breakfast" or a customer's balance means. Someone has to break the task into precise steps, as in the breakfast and ATM, and represent the information with the right data type, as in the customer record. If the instructions or the stored data are wrong, the computer still follows them exactly, which is why a misread balance in the ATM blocked a customer or cost the bank money. The program is only as correct as the instructions and the data it is given.

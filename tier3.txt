@@ -1,0 +1,37 @@
+TIER 3: THE SIMPLE CALCULATOR
+
+Model: INPUT -> PROCESSING -> OUTPUT
+
+ADDITION
+Input: 20 and 5
+Processing: add the two numbers together using the "+" operator
+Output: 25
+
+SUBTRACTION
+Input: 20 and 5
+Processing: subtract the second number from the first using the "-" operator
+Output: 15
+
+MULTIPLICATION
+Input: 20 and 5
+Processing: multiply the two numbers together using the "*" operator
+Output: 100
+
+DIVISION
+Input: 20 and 5
+Processing: divide the first number by the second using the "/" operator
+Output: 4
+
+REASONING CHALLENGE: DIVISION BY ZERO
+Input: number_1 = 20, number_2 = 0
+
+If the operator is division, check whether the second number is 0.
+If it is 0, tell the user "cannot divide by zero", do not perform the division, and ask the user for a different second number. Check the new number the same way.
+Otherwise, continue with the division.
+
+The check only matters for division. Addition, subtraction and multiplication with 0 all have valid answers, so they do not need it.
+
+A well-designed program should check for an impossible operation before performing it, and tell the user what went wrong instead of failing.
+
+OBJECTIVE
+A program receives input, performs the set rule to produce the output.

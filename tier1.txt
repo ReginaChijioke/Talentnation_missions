@@ -1,0 +1,45 @@
+TIER 1: THE LITERAL ASSISTANT
+
+Task: Precise instructions for Make me breakfast (Scrambled Eggs)
+
+GATHERING
+1. Go to the pantry at the left end of the hall. From the utensil aisle, get the pan, bowl, whisk, and plate (the plate is on the bottom shelf). Place them on the countertop until they are needed.
+2. Get three eggs from the crate on the top right shelf.
+3. Get the salt and pepper from the bottom right shelf.
+
+PREPARING THE EGGS
+4. Crack the three eggs into the bowl and discard the shells in the trash can.
+5. If a shell falls into the bowl, pick it out and throw it away. Otherwise, carry on.
+6. Add half a teaspoon of salt and half a teaspoon of pepper.
+7. Use the whisk to mix thoroughly.
+
+LIGHTING THE STOVE
+8. Pick up the lighter from the countertop.
+9. Turn on the gas knob and light the stove with the lighter.
+10. If there is no flame, turn the knob back to its initial position, then report no flame to the person who sent you. Stop here.
+11. Set the heat to medium.
+
+COOKING
+12. Put the pan on the stove.
+13. Add two tablespoons of oil.
+14. Wait one minute for the oil to heat, then pour the egg mixture into the pan. Start counting time from this moment.
+15. Stir every one minute until the stove is turned off. Stirring stops at the three-minute mark, but if extra time is given, continue the stirring sequence.
+16. If the time is three minutes or less and the egg is solid, turn off the stove and put the egg on the plate.
+17. If the time is three minutes and the egg is liquid, wait an extra two minutes.
+18. If the extra two minutes have passed and the egg is still liquid, turn off the gas, then report egg still uncooked, gas turned off to the person who sent you.
+
+FINISHING
+19. Gently place the hot pan in the sink.
+20. Take the plate to the instructor, who is sitting at the dining table in the left corner of the kitchen, as seen from the countertop.
+
+REASONING CHALLENGE: Which parts of my original instruction required assumptions?
+
+- Breakfast did not say which food to make, how much, where the ingredients are, or what equipment to use.
+- Make did not say how to make it, or when and where. It hid process details such as setting the heat to medium, stirring at intervals, the order of lighting the stove, placing the pan and adding the oil, checking for a flame, and removing shells.
+- Me did not say who receives the food or where they are. In my instructions, me is the instructor sitting at the dining table, and the same person receives any failure report.
+
+The robot couldn't have guessed the heat level or the stirring because it doesn't know what heat the eggs need, and it doesn't know how to make scrambled eggs without being told explicitly.
+
+KEY LESSON
+
+Computers need explicit instructions because they cannot carry out a task without broken-down instructions. They can't infer missing information like humans do.

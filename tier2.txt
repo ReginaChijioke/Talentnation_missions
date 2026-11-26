@@ -1,0 +1,36 @@
+TIER 2: THE ATM ALGORITHM
+
+Problem: Withdraw money from an ATM.
+
+ALGORITHM
+1. The customer inserts the card into the machine.
+2. If the card cannot be read, tell the customer the card cannot be read, reject the card, and end the session.
+3. If the card can be read, ask the customer to input their PIN.
+4. If the PIN is incorrect, tell the customer the PIN is incorrect, how many attempts are left, and that the card will be retained after the third unsuccessful attempt. Let the customer try again.
+5. If the correct PIN is entered on any attempt, reset the attempt count to zero.
+6. If the third attempt is wrong, retain the card, tell the customer the card has been retained and that they need to go inside the bank to retrieve it, and end the session.
+7. Ask the customer for the amount they want to withdraw.
+8. If the amount is greater than the balance, tell the customer they have insufficient funds and ask if they want to try a smaller amount. If yes, go back to step 7. If no, end the transaction and eject the card.
+9. If the balance is greater than or equal to the amount, check whether the ATM has enough cash to dispense.
+10. If the ATM does not have enough cash, do not deduct from the customer's account. Tell the customer there is insufficient cash in the machine, end the transaction, and eject the card.
+11. If the ATM has enough cash, deduct the amount from the customer's account, then dispense the cash.
+12. If the cash jams during dispensing, undo the deduction on the customer's account, report to the customer, and eject the card.
+13. If the undo fails, record the customer's account information, the amount, and which machine had the problem. Report to bank management, and tell the customer that the issue has been reported to the management and will be sorted.
+14. If the cash is dispensed, ask the customer if they want to perform another transaction.
+15. If yes, go back to step 7 and compare the new amount against the new balance (the old balance minus the previous withdrawal). Do not ask for the PIN again.
+16. If no, eject the card.
+
+THINKING ABOUT FAILURE
+- Card cannot be read: reject the card and end the session before asking for a PIN.
+- PIN is incorrect: show attempts left, allow retries, and retain the card after three wrong attempts because the card might be stolen. A correct PIN resets the count so the next visit is not affected.
+- Amount is greater than the balance: tell the customer and offer a smaller amount.
+- ATM does not have enough cash: do not deduct, tell the customer, end the transaction, and eject the card. The cash is checked before the deduction so no one is charged for money that is not dispensed.
+- Transaction cannot be completed (cash jams): undo the deduction, report to the customer, and eject the card, so the customer does not lose money because of the machine's failure. If the undo fails, record the details and report to bank management.
+
+PROBLEM VS ALGORITHM
+A problem is a difficult situation or obstacle that requires a solution, while an algorithm is a step-by-step process of solving a problem.
+
+PROBLEM, ALGORITHM, PROGRAM
+Problem: the goal. Withdraw money from an ATM.
+Algorithm: the step-by-step procedure for solving it, written so a person can follow it.
+Program: the algorithm written in a programming language so a computer can execute it.

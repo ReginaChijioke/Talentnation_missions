@@ -1,0 +1,30 @@
+TIER 4: THE DATA TRANSLATOR
+
+DATA IN THE EXAMPLE
+Customer name: Victor        -> text (string)
+Age: 30                      -> integer
+Account balance: 150000.50   -> float
+Account active: Yes          -> bool (True or False)
+
+WHY EACH PIECE NEEDS A REPRESENTATION
+- The kind of information decides what can be done with it. 30 + 5 works because 30 is a number. "Victor" + 5 has no meaning because "Victor" is text.
+- Age is a whole number, so an integer is enough. The balance has smaller units (kobo), so it needs a float. Stored as an integer, the fractional part would be lost.
+- Account active is better as a bool than as the word "Yes". With text, "Yes", "yes" and "Y" mean the same to a person but a literal machine would treat them as different, so some customers would be wrongly blocked. A bool has only two possible values, so the spelling problem disappears.
+- Money can also be stored as whole units of the smallest currency. 150000.50 naira is 15000050 kobo, so no fraction is ever needed.
+
+FROM REAL-WORLD INFORMATION TO BINARY
+Real-world information -> data type -> number -> binary -> stored by the computer
+- A bool is one bit (True is 1, False is 0).
+- An integer is a number written in base 2 (30 is 11110).
+- Text is stored by giving each character a number, then storing that number in binary (A is 65, which is 01000001).
+The bits alone do not say what they mean. The data type tells the computer how to read them: the pattern 01000001 is the number 65 as an integer and the letter A as text.
+
+REASONING CHALLENGE: THE BALANCE IS READ INCORRECTLY
+- If the balance is read as a smaller value than the real one, the balance check wrongly blocks a customer who has enough money.
+- If the balance is read as a larger value, the balance check lets through a withdrawal the customer cannot afford, and the bank loses money.
+- The ATM steps were followed correctly in both cases. The instructions were fine, but wrong information was supplied. A computer can only process information correctly when the stored representation is interpreted correctly.
+
+OBJECTIVE
+Data is information represented in a form that a computer can store, process, and communicate. Data types are used to avoid mistakes and misinterpretation.
+
+A data type tells the computer how to read a stored value, so 01000001 is read as 65 or as A on purpose, and not by accident.
